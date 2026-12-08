@@ -332,9 +332,5 @@ Every issue is documented with symptom, root cause, fix and evidence in [`docs/P
 
 ## Author
 
-**Md. Shahanur Zilane**, Machine Learning & AI Engineer
-
-- GitHub: [ZilanAlvi](https://github.com/ZilanAlvi)
-- LinkedIn: [zilane](https://www.linkedin.com/in/zilane)
-
+**Md. Shahanur Zilane**
 If you find this project useful, consider giving it a ⭐.
